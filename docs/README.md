@@ -14,17 +14,18 @@ Fail: the user cannot sign in
 
 
 ## Technology stack:
--HTML5 
--CSS3 
--JavaScript 
--jQuery 
--Bootstrap 5 
--Bootstrap Icons 
--Normalize.css 
--Google Fonts 
--Git 
--GitHub 
--GitHub Pages 
+
+- HTML5 
+- CSS3 
+- JavaScript 
+- jQuery 
+- Bootstrap 5 
+- Bootstrap Icons 
+- Normalize.css 
+- Google Fonts 
+- Git 
+- GitHub 
+- GitHub Pages 
 
 
 ## Validation + accessibility
