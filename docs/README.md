@@ -34,3 +34,32 @@ HTML Validation - I checked the HTML structure to make sure the pages are organi
 /* attribution 
 AI assistance: asked ChatGPT to explain what I needed to do for the technology stacks
 */
+## ECHO Deployment
+
+### Application Links
+
+- GitHub Repo: https://github.com/Samhiggins024/dev-echo-1
+- GitHub Pages: https://samhiggins024.github.io/dev-echo-1/
+- GCP Deployment: https://sam.barrycumbie.com
+- GCP External IP: 104.154.202.72
+- [SSH Verification Issue #1](https://github.com/Samhiggins024/dev-echo-1/issues/1)
+
+### Deployment Summary
+
+This application is deployed to a Google Cloud Compute Engine VM running Debian Linux and Nginx.
+
+The application is cloned from GitHub into ~/app and its files are copied into /var/www/html for Nginx to serve.
+
+### Linux Commands
+
+- `git clone` clones the GitHub repository onto the VM.
+- `sudo cp -a` copies application files to the Nginx document root.
+- `curl -I` tests the web server's HTTP response headers.
+
+## SSH Access Verification
+
+I successfully connected to my GCP VM from my local computer using SSH key authentication.
+
+Both my public SSH key and the instructor's student-key.pub are authorized through GCP VM metadata.
+
+- [SSH Verification Issue #1](https://github.com/Samhiggins024/dev-echo-1/issues/1)
